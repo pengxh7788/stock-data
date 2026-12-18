@@ -1,0 +1,9 @@
+{
+ "checkedAt": "2026-12-18T15:02:13",
+ "total": 5556,
+ "threshold": 0.05,
+ "badDatesBefore": [],
+ "repairedCells": 0,
+ "badDatesAfter": [],
+ "ok": true
+}
